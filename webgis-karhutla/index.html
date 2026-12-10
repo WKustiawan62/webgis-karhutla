@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WebGIS Zona Rawan Karhutla Kalimantan Tengah</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-peat text-ash">
+<header class="flex items-center justify-between gap-4 px-5 py-3 border-b border-line">
+  <div class="flex items-center gap-3">
+    <i data-lucide="flame" class="w-7 h-7 text-ember"></i>
+    <div>
+      <h1 class="font-display text-lg font-extrabold leading-tight">Zona Rawan Karhutla Kalimantan Tengah</h1>
+      <p class="text-xs text-dim">K-Means Clustering, NASA FIRMS VIIRS NOAA-20, <span id="periode"></span></p>
+    </div>
+  </div>
+  <nav class="flex gap-1 text-sm" id="tabs">
+    <button data-tab="peta" class="tab active"><i data-lucide="map"></i><span>Peta</span></button>
+    <button data-tab="analisis" class="tab"><i data-lucide="bar-chart-3"></i><span>Analisis KDD</span></button>
+    <button data-tab="tabel" class="tab"><i data-lucide="table-2"></i><span>Profil Wilayah</span></button>
+  </nav>
+</header>
+
+<main>
+  <!-- PETA -->
+  <section id="peta" class="panel active grid lg:grid-cols-[300px_1fr_320px]">
+    <aside class="side p-4 space-y-5 overflow-y-auto">
+      <div>
+        <h2 class="h2"><i data-lucide="layers"></i>Layer</h2>
+        <label class="row"><input type="checkbox" id="lyrZona" checked> Zona rawan per kabupaten</label>
+        <label class="row"><input type="checkbox" id="lyrHeat" checked> Kepadatan titik panas</label>
+        <label class="row"><input type="checkbox" id="lyrPts"> Titik hotspot per klaster</label>
+        <label class="row"><input type="checkbox" id="lyrCent" checked> Centroid klaster</label>
+      </div>
+      <div>
+        <h2 class="h2"><i data-lucide="calendar-range"></i>Tahun</h2>
+        <select id="fYear" class="inp"></select>
+      </div>
+      <div>
+        <h2 class="h2"><i data-lucide="filter"></i>Klaster ditampilkan</h2>
+        <div id="fCluster" class="space-y-1"></div>
+      </div>
+      <div>
+        <h2 class="h2"><i data-lucide="search"></i>Cari kabupaten/kota</h2>
+        <input id="fSearch" list="kabList" class="inp" placeholder="Ketik nama wilayah">
+        <datalist id="kabList"></datalist>
+      </div>
+      <div>
+        <h2 class="h2"><i data-lucide="globe-2"></i>Peta dasar</h2>
+        <select id="fBase" class="inp">
+          <option value="dark">Gelap</option><option value="osm">OpenStreetMap</option><option value="sat">Citra satelit</option>
+        </select>
+      </div>
+    </aside>
+
+    <div class="relative">
+      <div id="map"></div>
+      <div id="legend" class="legend"></div>
+      <button id="btnReset" class="mapbtn" title="Kembali ke seluruh Kalteng"><i data-lucide="maximize"></i></button>
+    </div>
+
+    <aside class="side p-4 overflow-y-auto" id="detail">
+      <div id="detailEmpty" class="text-dim text-sm flex flex-col items-center text-center gap-3 mt-10">
+        <i data-lucide="mouse-pointer-click" class="w-8 h-8"></i>
+        Klik salah satu kabupaten/kota di peta untuk melihat profil klaster, tren tahunan, dan rekomendasi prioritas.
+      </div>
+      <div id="detailBody" class="hidden space-y-4"></div>
+    </aside>
+  </section>
+
+  <!-- ANALISIS -->
+  <section id="analisis" class="panel p-5 space-y-6 overflow-y-auto">
+    <div id="kdd" class="kdd"></div>
+    <div class="grid md:grid-cols-4 gap-4" id="kpi"></div>
+    <div class="grid lg:grid-cols-2 gap-5">
+      <figure class="card"><figcaption><i data-lucide="trending-down"></i>Elbow Method (SSE k = 1 sampai 10)</figcaption><canvas id="cElbow"></canvas></figure>
+      <figure class="card"><figcaption><i data-lucide="pie-chart"></i>Distribusi titik per klaster</figcaption><canvas id="cCluster"></canvas></figure>
+      <figure class="card"><figcaption><i data-lucide="list-filter"></i>Reduksi data pra-pemrosesan</figcaption><canvas id="cFunnel"></canvas></figure>
+      <figure class="card"><figcaption><i data-lucide="calendar-days"></i>Hotspot bulanan per tahun</figcaption><canvas id="cMonth"></canvas></figure>
+    </div>
+    <div class="card overflow-x-auto"><h3 class="h2"><i data-lucide="target"></i>Profil centroid klaster</h3><table class="tbl" id="tCluster"></table></div>
+  </section>
+
+  <!-- TABEL -->
+  <section id="tabel" class="panel p-5 overflow-y-auto">
+    <div class="card overflow-x-auto">
+      <div class="flex items-center justify-between mb-3 gap-3 flex-wrap">
+        <h3 class="h2 m-0"><i data-lucide="building-2"></i>Profil zona rawan 14 kabupaten/kota</h3>
+        <button id="btnCsv" class="btn"><i data-lucide="download"></i>Unduh CSV</button>
+      </div>
+      <table class="tbl" id="tKab"></table>
+    </div>
+  </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script src="data/kabupaten.js"></script>
+<script src="data/model.js"></script>
+<script src="data/points.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
