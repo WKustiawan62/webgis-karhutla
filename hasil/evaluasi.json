@@ -1,0 +1,517 @@
+{
+ "n": 211596,
+ "per_k": [
+  {
+   "k": 2,
+   "sse": 17073.250159279338,
+   "silhouette": 0.346910189791744,
+   "dbi": 1.186822445638604
+  },
+  {
+   "k": 3,
+   "sse": 12379.549627088385,
+   "silhouette": 0.3499385606000015,
+   "dbi": 1.068397549167232
+  },
+  {
+   "k": 4,
+   "sse": 9700.978936904768,
+   "silhouette": 0.3422872924395161,
+   "dbi": 1.023003593148288
+  },
+  {
+   "k": 5,
+   "sse": 8267.634374107765,
+   "silhouette": 0.343742756395585,
+   "dbi": 1.0554130493409701
+  },
+  {
+   "k": 6,
+   "sse": 7519.862289851329,
+   "silhouette": 0.33115486212079964,
+   "dbi": 1.1638217908229957
+  },
+  {
+   "k": 7,
+   "sse": 6882.469568205426,
+   "silhouette": 0.3227352391443834,
+   "dbi": 1.0705991386450122
+  },
+  {
+   "k": 8,
+   "sse": 6285.1033749033795,
+   "silhouette": 0.2903685504441958,
+   "dbi": 1.1814977432958726
+  },
+  {
+   "k": 9,
+   "sse": 5768.946609027145,
+   "silhouette": 0.2761132533879955,
+   "dbi": 1.1340187913848079
+  },
+  {
+   "k": 10,
+   "sse": 5296.069967431236,
+   "silhouette": 0.2845704419877614,
+   "dbi": 1.0941418221965453
+  }
+ ],
+ "stabilitas": {
+  "ari_min": 0.9979876188313442,
+  "ari_mean": 0.9988330682704001,
+  "sse_min": 9700.977537357536,
+  "sse_max": 9700.984532284625
+ },
+ "ablasi": [
+  {
+   "konfigurasi": "Penuh (lat, lon, brightness, FRP)",
+   "silhouette": 0.3422872924395161,
+   "dbi": 1.023003593148288,
+   "ari_vs_penuh": 1.0
+  },
+  {
+   "konfigurasi": "Hanya spasial (lat, lon)",
+   "silhouette": 0.39881632136513345,
+   "dbi": 0.9655500823200633,
+   "ari_vs_penuh": 0.35111693295080515
+  },
+  {
+   "konfigurasi": "Hanya intensitas (brightness, FRP)",
+   "silhouette": 0.5600292385893225,
+   "dbi": 0.5771691671628887,
+   "ari_vs_penuh": 0.3533812612193267
+  },
+  {
+   "konfigurasi": "Penuh dengan skala spasial isotropik",
+   "silhouette": 0.3624165483031082,
+   "dbi": 0.9706300833538282,
+   "ari_vs_penuh": 0.9579125820950468
+  }
+ ],
+ "nrt": {
+  "n_archive": 73184,
+  "n_nrt": 138412,
+  "ari_pada_titik_archive": 0.6291277801942708,
+  "ari_pada_titik_nrt": 0.6136330297432029,
+  "geser_centroid_maks": 0.6324930776052532,
+  "silhouette_archive": 0.33697276444555735
+ },
+ "sensitivitas_bobot": {
+  "0.3": {
+   "sama_dengan_w05": 0.5714285714285714,
+   "zona": {
+    "Barito Selatan": "Sedang",
+    "Barito Timur": "Sedang",
+    "Barito Utara": "Tinggi",
+    "Gunung Mas": "Rendah",
+    "Kapuas": "Rendah",
+    "Katingan": "Rendah",
+    "Kotawaringin Barat": "Sedang",
+    "Kotawaringin Timur": "Sedang",
+    "Lamandau": "Rendah",
+    "Murung Raya": "Tinggi",
+    "Kota Palangka Raya": "Rendah",
+    "Pulang Pisau": "Tinggi",
+    "Seruyan": "Tinggi",
+    "Sukamara": "Tinggi"
+   }
+  },
+  "0.4": {
+   "sama_dengan_w05": 0.8571428571428571,
+   "zona": {
+    "Barito Selatan": "Rendah",
+    "Barito Timur": "Rendah",
+    "Barito Utara": "Sedang",
+    "Gunung Mas": "Rendah",
+    "Kapuas": "Sedang",
+    "Katingan": "Rendah",
+    "Kotawaringin Barat": "Sedang",
+    "Kotawaringin Timur": "Tinggi",
+    "Lamandau": "Rendah",
+    "Murung Raya": "Sedang",
+    "Kota Palangka Raya": "Tinggi",
+    "Pulang Pisau": "Tinggi",
+    "Seruyan": "Tinggi",
+    "Sukamara": "Tinggi"
+   }
+  },
+  "0.5": {
+   "sama_dengan_w05": 1.0,
+   "zona": {
+    "Barito Selatan": "Sedang",
+    "Barito Timur": "Rendah",
+    "Barito Utara": "Rendah",
+    "Gunung Mas": "Rendah",
+    "Kapuas": "Sedang",
+    "Katingan": "Rendah",
+    "Kotawaringin Barat": "Sedang",
+    "Kotawaringin Timur": "Tinggi",
+    "Lamandau": "Rendah",
+    "Murung Raya": "Sedang",
+    "Kota Palangka Raya": "Tinggi",
+    "Pulang Pisau": "Tinggi",
+    "Seruyan": "Tinggi",
+    "Sukamara": "Tinggi"
+   }
+  },
+  "0.6": {
+   "sama_dengan_w05": 0.8571428571428571,
+   "zona": {
+    "Barito Selatan": "Sedang",
+    "Barito Timur": "Rendah",
+    "Barito Utara": "Rendah",
+    "Gunung Mas": "Rendah",
+    "Kapuas": "Sedang",
+    "Katingan": "Sedang",
+    "Kotawaringin Barat": "Sedang",
+    "Kotawaringin Timur": "Tinggi",
+    "Lamandau": "Rendah",
+    "Murung Raya": "Rendah",
+    "Kota Palangka Raya": "Tinggi",
+    "Pulang Pisau": "Tinggi",
+    "Seruyan": "Tinggi",
+    "Sukamara": "Tinggi"
+   }
+  },
+  "0.7": {
+   "sama_dengan_w05": 0.8571428571428571,
+   "zona": {
+    "Barito Selatan": "Sedang",
+    "Barito Timur": "Rendah",
+    "Barito Utara": "Rendah",
+    "Gunung Mas": "Rendah",
+    "Kapuas": "Sedang",
+    "Katingan": "Sedang",
+    "Kotawaringin Barat": "Sedang",
+    "Kotawaringin Timur": "Tinggi",
+    "Lamandau": "Rendah",
+    "Murung Raya": "Rendah",
+    "Kota Palangka Raya": "Tinggi",
+    "Pulang Pisau": "Tinggi",
+    "Seruyan": "Tinggi",
+    "Sukamara": "Tinggi"
+   }
+  }
+ },
+ "pembanding": {
+  "kesesuaian_ikw_vs_kepadatan": 0.8571428571428571,
+  "kesesuaian_ikw_vs_jumlah": 0.6428571428571429,
+  "spearman_ikw_vs_total": 0.5692307692307692,
+  "spearman_ikw_vs_kepadatan": 0.8373626373626375
+ },
+ "kabupaten": [
+  {
+   "kabupaten": "Barito Selatan",
+   "total": 7875,
+   "luas_km2": 6404.22,
+   "kepadatan": 1229.658,
+   "I": 0.574,
+   "D": 0.462,
+   "IKW": 0.518,
+   "zona": "Sedang",
+   "frp_total": 49162.81,
+   "brightness": 326.751,
+   "frp_mean": 6.243,
+   "klaster_dominan": 1,
+   "zona_kepadatan": "Sedang",
+   "zona_jumlah": "Sedang"
+  },
+  {
+   "kabupaten": "Barito Timur",
+   "total": 1511,
+   "luas_km2": 3003.37,
+   "kepadatan": 503.102,
+   "I": 0.704,
+   "D": 0.231,
+   "IKW": 0.467,
+   "zona": "Rendah",
+   "frp_total": 10075.89,
+   "brightness": 330.006,
+   "frp_mean": 6.668,
+   "klaster_dominan": 1,
+   "zona_kepadatan": "Rendah",
+   "zona_jumlah": "Rendah"
+  },
+  {
+   "kabupaten": "Barito Utara",
+   "total": 2273,
+   "luas_km2": 9919.692,
+   "kepadatan": 229.14,
+   "I": 0.855,
+   "D": 0.077,
+   "IKW": 0.466,
+   "zona": "Rendah",
+   "frp_total": 25216.96,
+   "brightness": 334.539,
+   "frp_mean": 11.094,
+   "klaster_dominan": 1,
+   "zona_kepadatan": "Rendah",
+   "zona_jumlah": "Rendah"
+  },
+  {
+   "kabupaten": "Gunung Mas",
+   "total": 4399,
+   "luas_km2": 10105.856,
+   "kepadatan": 435.292,
+   "I": 0.575,
+   "D": 0.154,
+   "IKW": 0.364,
+   "zona": "Rendah",
+   "frp_total": 28232.99,
+   "brightness": 325.803,
+   "frp_mean": 6.418,
+   "klaster_dominan": 1,
+   "zona_kepadatan": "Rendah",
+   "zona_jumlah": "Rendah"
+  },
+  {
+   "kabupaten": "Kapuas",
+   "total": 31321,
+   "luas_km2": 17292.182,
+   "kepadatan": 1811.281,
+   "I": 0.474,
+   "D": 0.615,
+   "IKW": 0.545,
+   "zona": "Sedang",
+   "frp_total": 182204.53,
+   "brightness": 324.083,
+   "frp_mean": 5.817,
+   "klaster_dominan": 3,
+   "zona_kepadatan": "Sedang",
+   "zona_jumlah": "Tinggi"
+  },
+  {
+   "kabupaten": "Katingan",
+   "total": 20676,
+   "luas_km2": 19418.569,
+   "kepadatan": 1064.754,
+   "I": 0.506,
+   "D": 0.385,
+   "IKW": 0.445,
+   "zona": "Rendah",
+   "frp_total": 134044.94,
+   "brightness": 324.667,
+   "frp_mean": 6.483,
+   "klaster_dominan": 3,
+   "zona_kepadatan": "Sedang",
+   "zona_jumlah": "Tinggi"
+  },
+  {
+   "kabupaten": "Kotawaringin Barat",
+   "total": 13936,
+   "luas_km2": 8387.315,
+   "kepadatan": 1661.557,
+   "I": 0.555,
+   "D": 0.538,
+   "IKW": 0.547,
+   "zona": "Sedang",
+   "frp_total": 125628.5,
+   "brightness": 328.005,
+   "frp_mean": 9.015,
+   "klaster_dominan": 2,
+   "zona_kepadatan": "Sedang",
+   "zona_jumlah": "Sedang"
+  },
+  {
+   "kabupaten": "Kotawaringin Timur",
+   "total": 28695,
+   "luas_km2": 15698.246,
+   "kepadatan": 1827.911,
+   "I": 0.533,
+   "D": 0.692,
+   "IKW": 0.613,
+   "zona": "Tinggi",
+   "frp_total": 205234.31,
+   "brightness": 326.816,
+   "frp_mean": 7.152,
+   "klaster_dominan": 2,
+   "zona_kepadatan": "Tinggi",
+   "zona_jumlah": "Tinggi"
+  },
+  {
+   "kabupaten": "Lamandau",
+   "total": 5689,
+   "luas_km2": 7329.62,
+   "kepadatan": 776.166,
+   "I": 0.614,
+   "D": 0.308,
+   "IKW": 0.461,
+   "zona": "Rendah",
+   "frp_total": 47874.24,
+   "brightness": 328.102,
+   "frp_mean": 8.415,
+   "klaster_dominan": 2,
+   "zona_kepadatan": "Rendah",
+   "zona_jumlah": "Rendah"
+  },
+  {
+   "kabupaten": "Murung Raya",
+   "total": 2437,
+   "luas_km2": 23907.496,
+   "kepadatan": 101.935,
+   "I": 0.957,
+   "D": 0.0,
+   "IKW": 0.479,
+   "zona": "Sedang",
+   "frp_total": 32669.9,
+   "brightness": 337.867,
+   "frp_mean": 13.406,
+   "klaster_dominan": 1,
+   "zona_kepadatan": "Rendah",
+   "zona_jumlah": "Rendah"
+  },
+  {
+   "kabupaten": "Kota Palangka Raya",
+   "total": 16177,
+   "luas_km2": 2602.458,
+   "kepadatan": 6216.046,
+   "I": 0.342,
+   "D": 1.0,
+   "IKW": 0.671,
+   "zona": "Tinggi",
+   "frp_total": 71460.55,
+   "brightness": 320.126,
+   "frp_mean": 4.417,
+   "klaster_dominan": 3,
+   "zona_kepadatan": "Tinggi",
+   "zona_jumlah": "Sedang"
+  },
+  {
+   "kabupaten": "Pulang Pisau",
+   "total": 37787,
+   "luas_km2": 9721.775,
+   "kepadatan": 3886.842,
+   "I": 0.492,
+   "D": 0.923,
+   "IKW": 0.708,
+   "zona": "Tinggi",
+   "frp_total": 250659.41,
+   "brightness": 325.426,
+   "frp_mean": 6.633,
+   "klaster_dominan": 3,
+   "zona_kepadatan": "Tinggi",
+   "zona_jumlah": "Tinggi"
+  },
+  {
+   "kabupaten": "Seruyan",
+   "total": 31806,
+   "luas_km2": 16632.095,
+   "kepadatan": 1912.327,
+   "I": 0.646,
+   "D": 0.769,
+   "IKW": 0.708,
+   "zona": "Tinggi",
+   "frp_total": 272682.03,
+   "brightness": 330.598,
+   "frp_mean": 8.573,
+   "klaster_dominan": 2,
+   "zona_kepadatan": "Tinggi",
+   "zona_jumlah": "Tinggi"
+  },
+  {
+   "kabupaten": "Sukamara",
+   "total": 7014,
+   "luas_km2": 3285.445,
+   "kepadatan": 2134.871,
+   "I": 0.76,
+   "D": 0.846,
+   "IKW": 0.803,
+   "zona": "Tinggi",
+   "frp_total": 58370.33,
+   "brightness": 333.534,
+   "frp_mean": 8.322,
+   "klaster_dominan": 2,
+   "zona_kepadatan": "Tinggi",
+   "zona_jumlah": "Sedang"
+  }
+ ],
+ "musim": {
+  "2022": 54.30737422467264,
+  "2023": 93.5842427109024,
+  "2024": 82.91490779826705,
+  "2025": 75.86685159500693,
+  "2026": 96.53270702853166
+ },
+ "klaster_tahun": {
+  "2022": [
+   31,
+   787,
+   504,
+   129
+  ],
+  "2023": [
+   3440,
+   10189,
+   10056,
+   5914
+  ],
+  "2024": [
+   98,
+   2614,
+   1364,
+   425
+  ],
+  "2025": [
+   49,
+   2044,
+   1307,
+   205
+  ],
+  "2026": [
+   32388,
+   44342,
+   41042,
+   54668
+  ]
+ },
+ "sev": [
+  0.20753832805346348,
+  0.6468449150151542,
+  0.6773888014266903,
+  0.20931412370728575
+ ],
+ "tier": {
+  "0": "Rendah",
+  "3": "Rendah",
+  "1": "Tinggi",
+  "2": "Tinggi"
+ },
+ "klaster": [
+  {
+   "id": 0,
+   "n": 36006,
+   "brightness": 309.6028689662834,
+   "frp": 2.3372593456646116,
+   "lat": -2.724004245959007,
+   "lon": 112.33617749264012,
+   "intensitas": "Rendah"
+  },
+  {
+   "id": 1,
+   "n": 59976,
+   "brightness": 340.0221441910098,
+   "frp": 10.200221922102175,
+   "lat": -2.2114135322462323,
+   "lon": 114.08414380818995,
+   "intensitas": "Tinggi"
+  },
+  {
+   "id": 2,
+   "n": 54273,
+   "brightness": 341.9365365835682,
+   "frp": 12.049509516702596,
+   "lat": -2.770483279715513,
+   "lon": 112.22478530871703,
+   "intensitas": "Tinggi"
+  },
+  {
+   "id": 3,
+   "n": 61341,
+   "brightness": 309.73007189318724,
+   "frp": 2.341508778793955,
+   "lat": -2.2746054007922925,
+   "lon": 114.02445576335566,
+   "intensitas": "Rendah"
+  }
+ ]
+}

@@ -32,7 +32,7 @@
     <aside class="side p-4 space-y-5 overflow-y-auto">
       <div>
         <h2 class="h2"><i data-lucide="layers"></i>Layer</h2>
-        <label class="row"><input type="checkbox" id="lyrZona" checked> Zona rawan per kabupaten</label>
+        <label class="row"><input type="checkbox" id="lyrZona" checked> Zona rawan per kabupaten (IKW)</label>
         <label class="row"><input type="checkbox" id="lyrHeat" checked> Kepadatan titik panas</label>
         <label class="row"><input type="checkbox" id="lyrPts"> Titik hotspot per klaster</label>
         <label class="row"><input type="checkbox" id="lyrCent" checked> Centroid klaster</label>
@@ -79,6 +79,7 @@
     <div class="grid md:grid-cols-4 gap-4" id="kpi"></div>
     <div class="grid lg:grid-cols-2 gap-5">
       <figure class="card"><figcaption><i data-lucide="trending-down"></i>Elbow Method (SSE k = 1 sampai 10)</figcaption><canvas id="cElbow"></canvas></figure>
+      <figure class="card"><figcaption><i data-lucide="activity"></i>Silhouette dan Davies-Bouldin untuk setiap k</figcaption><canvas id="cSilK"></canvas></figure>
       <figure class="card"><figcaption><i data-lucide="pie-chart"></i>Distribusi titik per klaster</figcaption><canvas id="cCluster"></canvas></figure>
       <figure class="card"><figcaption><i data-lucide="list-filter"></i>Reduksi data pra-pemrosesan</figcaption><canvas id="cFunnel"></canvas></figure>
       <figure class="card"><figcaption><i data-lucide="calendar-days"></i>Hotspot bulanan per tahun</figcaption><canvas id="cMonth"></canvas></figure>
@@ -91,6 +92,7 @@
     <div class="card overflow-x-auto">
       <div class="flex items-center justify-between mb-3 gap-3 flex-wrap">
         <h3 class="h2 m-0"><i data-lucide="building-2"></i>Profil zona rawan 14 kabupaten/kota</h3>
+        <p class="text-dim text-sm w-full">IKW = 0,5 x peringkat kepadatan hotspot + 0,5 x proporsi titik berintensitas tinggi. Zona bersifat relatif (tersil atas, tengah, bawah) antar kabupaten/kota.</p>
         <button id="btnCsv" class="btn"><i data-lucide="download"></i>Unduh CSV</button>
       </div>
       <table class="tbl" id="tKab"></table>
