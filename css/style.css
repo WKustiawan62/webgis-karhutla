@@ -5,6 +5,8 @@ body{font-family:"Source Serif 4",Georgia,serif;height:100vh;display:flex;flex-d
 main{flex:1;min-height:0}
 .panel{display:none;height:100%}.panel.active{display:grid}#analisis.active,#tabel.active{display:block}
 #peta{grid-template-rows:1fr}
+#peta.active{grid-template-columns:300px minmax(0,1fr) 320px}
+#peta>div{min-width:0}
 .side{background:var(--panel);border-right:1px solid var(--line)}#detail{border-left:1px solid var(--line);border-right:0}
 #map{height:100%;min-height:420px;background:#0e0b09}
 .tab{display:flex;align-items:center;gap:6px;padding:7px 12px;border-radius:6px;color:var(--dim)}
@@ -29,4 +31,6 @@ figcaption{display:flex;gap:8px;align-items:center;font-size:.9rem;font-weight:6
 .badge{display:inline-block;padding:2px 8px;border-radius:99px;font-family:"Archivo";font-size:.75rem;font-weight:600;color:#fff}
 .btn{display:flex;gap:6px;align-items:center;background:var(--ember);color:#fff;padding:7px 12px;border-radius:6px;font-size:.85rem}
 .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--panel);color:var(--ash)}
-@media(max-width:1023px){body{overflow:auto;height:auto}#peta.active{display:block}#map{height:60vh}.side{border:0}.tab span{display:none}}
+@media(max-width:1023px){body{overflow:auto;height:auto}#peta.active{display:flex;flex-direction:column}#peta>div{order:-1}#detail{min-height:160px}#map{height:60vh}.side{border:0}.tab span{display:none}}
+.leaflet-container path:focus,.leaflet-interactive:focus{outline:none}
+.kpi b{font-size:1.5rem}

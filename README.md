@@ -9,7 +9,7 @@ Implementasi tahap WebGIS dari penelitian *Pemetaan Zona Rawan Karhutla di Kalim
 ## Struktur
 ```
 index.html             3 tab: Peta, Analisis K-Means, Profil Wilayah
-css/ js/               tema dan logika aplikasi
+css/ js/               tema dan logika aplikasi (css/tw.css = utilitas Tailwind 3.4.17 yang sudah dikompilasi, tanpa CDN)
 data/                  kabupaten.js, model.js, points.js (dibuat oleh build_data.py)
 scripts/build_data.py  pipeline K-Means (pra-pemrosesan sampai evaluasi) untuk membangun folder data/
 scripts/evaluasi_tambahan.py   Silhouette/DBI per k, kestabilan, ablasi, sensitivitas NRT dan bobot IKW

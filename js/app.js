@@ -46,6 +46,12 @@
   }).addTo(map);
   const bounds = zonaLayer.getBounds();
   map.fitBounds(bounds);
+  // Ukuran kontainer peta dapat berubah setelah CSS, font, atau tab selesai dimuat; sinkronkan ukuran dan tampilan awal.
+  let userMoved = false;
+  ["mousedown", "touchstart", "wheel"].forEach(ev => map.getContainer().addEventListener(ev, () => { userMoved = true; }, { passive: true }));
+  const sesuaikan = () => { map.invalidateSize({ pan: false }); if (!userMoved) map.fitBounds(bounds); };
+  if (window.ResizeObserver) new ResizeObserver(sesuaikan).observe($("map"));
+  window.addEventListener("load", sesuaikan);
   $("btnReset").onclick = () => map.fitBounds(bounds);
 
   /* ---------- Heatmap & titik ---------- */
@@ -98,6 +104,7 @@
     selected = l; l.setStyle({ weight: 3, color: "#fff", fillOpacity: .65 });
     map.fitBounds(l.getBounds(), { padding: [30, 30] });
     const p = l.feature.properties;
+    if (window.innerWidth < 1024) setTimeout(() => $("detail").scrollIntoView({ behavior: "smooth", block: "start" }), 350);
     $("detailEmpty").classList.add("hidden");
     const b = $("detailBody"); b.classList.remove("hidden");
     b.innerHTML = `
