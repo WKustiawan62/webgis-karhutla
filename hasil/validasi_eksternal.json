@@ -1,0 +1,342 @@
+{
+ "cutoff": "2026-07-31",
+ "sipongi_total_per_tahun": {
+  "2022": 1547.0,
+  "2023": 165896.45,
+  "2024": 11459.89,
+  "2025": 4803.99,
+  "2026": 7634.46
+ },
+ "korelasi": {
+  "A. IKW (seluruh periode) vs luas terbakar 2022-cutoff": {
+   "n": 14,
+   "rho": 0.719,
+   "p": 0.004
+  },
+  "B. IKW (periode sepadan) vs luas terbakar 2022-cutoff": {
+   "n": 14,
+   "rho": 0.552,
+   "p": 0.041,
+   "ci95": [
+    -0.04,
+    0.92
+   ]
+  },
+  "C. Jumlah titik (periode sepadan) vs luas terbakar 2022-cutoff": {
+   "n": 14,
+   "rho": 0.793,
+   "p": 0.001,
+   "ci95": [
+    0.43,
+    0.95
+   ]
+  },
+  "H. Komponen D (peringkat kepadatan) vs luas terbakar": {
+   "n": 14,
+   "rho": 0.666,
+   "p": 0.009
+  },
+  "I. Komponen I (proporsi intensitas tinggi) vs luas terbakar": {
+   "n": 14,
+   "rho": -0.622,
+   "p": 0.018
+  },
+  "D. IKW 2022-2025 vs luas terbakar 2022-2025": {
+   "n": 14,
+   "rho": 0.56,
+   "p": 0.037
+  },
+  "E. Jumlah titik 2022-2025 vs luas terbakar 2022-2025": {
+   "n": 14,
+   "rho": 0.763,
+   "p": 0.002
+  },
+  "F. Kepadatan titik vs luas terbakar per 1.000 km2 (periode sepadan)": {
+   "n": 14,
+   "rho": 0.864,
+   "p": 0.0
+  },
+  "J. Tanpa 2023: IKW vs luas kebakaran": {
+   "n": 14,
+   "rho": 0.086,
+   "p": 0.771
+  },
+  "K. Tanpa 2023: jumlah titik vs luas kebakaran": {
+   "n": 14,
+   "rho": 0.363,
+   "p": 0.203
+  },
+  "L. Tanpa 2023: kepadatan titik vs luas kebakaran per 1.000 km2": {
+   "n": 14,
+   "rho": 0.455,
+   "p": 0.102
+  },
+  "G. Per tahun 2022: titik vs luas terbakar": {
+   "n": 14,
+   "rho": 0.43,
+   "p": 0.124
+  },
+  "G. Per tahun 2023: titik vs luas terbakar": {
+   "n": 14,
+   "rho": 0.846,
+   "p": 0.0
+  },
+  "G. Per tahun 2024: titik vs luas terbakar": {
+   "n": 14,
+   "rho": 0.524,
+   "p": 0.054
+  },
+  "G. Per tahun 2025: titik vs luas terbakar": {
+   "n": 14,
+   "rho": 0.657,
+   "p": 0.011
+  },
+  "G. Per tahun 2026: titik vs luas terbakar": {
+   "n": 14,
+   "rho": 0.623,
+   "p": 0.017
+  }
+ },
+ "data": [
+  {
+   "key": "barito selatan",
+   "ha_kum": 12723.38,
+   "ha_2225": 11877.3,
+   "titik_m": 2458,
+   "titik_25": 2404,
+   "titik_all": 7875,
+   "ikw_all": 0.518,
+   "ikw_m": 0.744,
+   "ikw_25": 0.743,
+   "luas": 6404.22,
+   "ha_km2": 1986.718,
+   "tp_km2": 383.809,
+   "titik_x": 408,
+   "ha_x": 2228.74
+  },
+  {
+   "key": "barito timur",
+   "ha_kum": 1536.68,
+   "ha_2225": 1522.44,
+   "titik_m": 666,
+   "titik_25": 640,
+   "titik_all": 1511,
+   "ikw_all": 0.467,
+   "ikw_m": 0.635,
+   "ikw_25": 0.676,
+   "luas": 3003.37,
+   "ha_km2": 511.652,
+   "tp_km2": 221.751,
+   "titik_x": 388,
+   "ha_x": 292.03
+  },
+  {
+   "key": "barito utara",
+   "ha_kum": 2496.98,
+   "ha_2225": 2377.45,
+   "titik_m": 1665,
+   "titik_25": 1565,
+   "titik_all": 2273,
+   "ikw_all": 0.466,
+   "ikw_m": 0.521,
+   "ikw_25": 0.527,
+   "luas": 9919.692,
+   "ha_km2": 251.72,
+   "tp_km2": 167.848,
+   "titik_x": 1168,
+   "ha_x": 1664.52
+  },
+  {
+   "key": "gunung mas",
+   "ha_kum": 1689.87,
+   "ha_2225": 1608.07,
+   "titik_m": 1245,
+   "titik_25": 1074,
+   "titik_all": 4399,
+   "ikw_all": 0.364,
+   "ikw_m": 0.458,
+   "ikw_25": 0.463,
+   "luas": 10105.856,
+   "ha_km2": 167.217,
+   "tp_km2": 123.196,
+   "titik_x": 830,
+   "ha_x": 683.52
+  },
+  {
+   "key": "kapuas",
+   "ha_kum": 40107.33,
+   "ha_2225": 39664.9,
+   "titik_m": 4458,
+   "titik_25": 4175,
+   "titik_all": 31321,
+   "ikw_all": 0.545,
+   "ikw_m": 0.625,
+   "ikw_25": 0.628,
+   "luas": 17292.182,
+   "ha_km2": 2319.391,
+   "tp_km2": 257.804,
+   "titik_x": 1107,
+   "ha_x": 2045.03
+  },
+  {
+   "key": "katingan",
+   "ha_kum": 11754.18,
+   "ha_2225": 11247.01,
+   "titik_m": 4089,
+   "titik_25": 3843,
+   "titik_all": 20676,
+   "ikw_all": 0.445,
+   "ikw_m": 0.555,
+   "ikw_25": 0.557,
+   "luas": 19418.569,
+   "ha_km2": 605.306,
+   "tp_km2": 210.572,
+   "titik_x": 1897,
+   "ha_x": 2808.6
+  },
+  {
+   "key": "kotawaringin barat",
+   "ha_kum": 7293.68,
+   "ha_2225": 7222.71,
+   "titik_m": 1677,
+   "titik_25": 1631,
+   "titik_all": 13936,
+   "ikw_all": 0.547,
+   "ikw_m": 0.465,
+   "ikw_25": 0.464,
+   "luas": 8387.315,
+   "ha_km2": 869.608,
+   "tp_km2": 199.945,
+   "titik_x": 184,
+   "ha_x": 306.88
+  },
+  {
+   "key": "kotawaringin timur",
+   "ha_kum": 15623.81,
+   "ha_2225": 14772.42,
+   "titik_m": 5718,
+   "titik_25": 5409,
+   "titik_all": 28695,
+   "ikw_all": 0.613,
+   "ikw_m": 0.658,
+   "ikw_25": 0.658,
+   "luas": 15698.246,
+   "ha_km2": 995.258,
+   "tp_km2": 364.245,
+   "titik_x": 1161,
+   "ha_x": 1747.42
+  },
+  {
+   "key": "lamandau",
+   "ha_kum": 1086.22,
+   "ha_2225": 885.21,
+   "titik_m": 1773,
+   "titik_25": 1481,
+   "titik_all": 5689,
+   "ikw_all": 0.461,
+   "ikw_m": 0.688,
+   "ikw_25": 0.656,
+   "luas": 7329.62,
+   "ha_km2": 148.196,
+   "tp_km2": 241.895,
+   "titik_x": 1265,
+   "ha_x": 428.14
+  },
+  {
+   "key": "murung raya",
+   "ha_kum": 2338.55,
+   "ha_2225": 2338.55,
+   "titik_m": 1698,
+   "titik_25": 1652,
+   "titik_all": 2437,
+   "ikw_all": 0.479,
+   "ikw_m": 0.494,
+   "ikw_25": 0.497,
+   "luas": 23907.496,
+   "ha_km2": 97.817,
+   "tp_km2": 71.024,
+   "titik_x": 1153,
+   "ha_x": 1864.47
+  },
+  {
+   "key": "palangka raya",
+   "ha_kum": 4043.24,
+   "ha_2225": 3926.21,
+   "titik_m": 1116,
+   "titik_25": 1056,
+   "titik_all": 16177,
+   "ikw_all": 0.671,
+   "ikw_m": 0.624,
+   "ikw_25": 0.625,
+   "luas": 2602.458,
+   "ha_km2": 1553.623,
+   "tp_km2": 428.825,
+   "titik_x": 85,
+   "ha_x": 151.09
+  },
+  {
+   "key": "pulang pisau",
+   "ha_kum": 50789.62,
+   "ha_2225": 50665.82,
+   "titik_m": 7111,
+   "titik_25": 6727,
+   "titik_all": 37787,
+   "ikw_all": 0.708,
+   "ikw_m": 0.766,
+   "ikw_25": 0.766,
+   "luas": 9721.775,
+   "ha_km2": 5224.316,
+   "tp_km2": 731.451,
+   "titik_x": 851,
+   "ha_x": 5088.5
+  },
+  {
+   "key": "seruyan",
+   "ha_kum": 18473.07,
+   "ha_2225": 17776.22,
+   "titik_m": 6133,
+   "titik_25": 5943,
+   "titik_all": 31806,
+   "ikw_all": 0.708,
+   "ikw_m": 0.762,
+   "ikw_25": 0.762,
+   "luas": 16632.095,
+   "ha_km2": 1110.688,
+   "tp_km2": 368.745,
+   "titik_x": 1010,
+   "ha_x": 1184.12
+  },
+  {
+   "key": "sukamara",
+   "ha_kum": 21385.18,
+   "ha_2225": 17823.02,
+   "titik_m": 1824,
+   "titik_25": 1556,
+   "titik_all": 7014,
+   "ikw_all": 0.803,
+   "ikw_m": 0.865,
+   "ikw_25": 0.867,
+   "luas": 3285.445,
+   "ha_km2": 6509.067,
+   "tp_km2": 555.176,
+   "titik_x": 525,
+   "ha_x": 4952.28
+  }
+ ],
+ "ikw_zona_all": {
+  "barito selatan": "Sedang",
+  "barito timur": "Rendah",
+  "barito utara": "Rendah",
+  "gunung mas": "Rendah",
+  "kapuas": "Sedang",
+  "katingan": "Rendah",
+  "kotawaringin barat": "Sedang",
+  "kotawaringin timur": "Tinggi",
+  "lamandau": "Rendah",
+  "murung raya": "Sedang",
+  "palangka raya": "Tinggi",
+  "pulang pisau": "Tinggi",
+  "seruyan": "Tinggi",
+  "sukamara": "Tinggi"
+ }
+}

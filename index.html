@@ -21,7 +21,7 @@
   </div>
   <nav class="flex gap-1 text-sm" id="tabs">
     <button data-tab="peta" class="tab active"><i data-lucide="map"></i><span>Peta</span></button>
-    <button data-tab="analisis" class="tab"><i data-lucide="bar-chart-3"></i><span>Analisis KDD</span></button>
+    <button data-tab="analisis" class="tab"><i data-lucide="bar-chart-3"></i><span>Analisis K-Means</span></button>
     <button data-tab="tabel" class="tab"><i data-lucide="table-2"></i><span>Profil Wilayah</span></button>
   </nav>
 </header>
@@ -75,7 +75,7 @@
 
   <!-- ANALISIS -->
   <section id="analisis" class="panel p-5 space-y-6 overflow-y-auto">
-    <div id="kdd" class="kdd"></div>
+    <div id="tahapan" class="tahapan"></div>
     <div class="grid md:grid-cols-4 gap-4" id="kpi"></div>
     <div class="grid lg:grid-cols-2 gap-5">
       <figure class="card"><figcaption><i data-lucide="trending-down"></i>Elbow Method (SSE k = 1 sampai 10)</figcaption><canvas id="cElbow"></canvas></figure>

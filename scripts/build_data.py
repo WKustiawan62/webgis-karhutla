@@ -1,5 +1,5 @@
 """
-build_data.py - Pipeline KDD (Tahap 1-6) yang menghasilkan data siap pakai WebGIS.
+build_data.py - Pipeline K-Means (pra-pemrosesan sampai zona rawan) yang menghasilkan data siap pakai WebGIS.
 
 Jalankan dari root repo:
     pip install pandas numpy scikit-learn shapely

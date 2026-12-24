@@ -8,13 +8,16 @@ Implementasi tahap WebGIS dari penelitian *Pemetaan Zona Rawan Karhutla di Kalim
 
 ## Struktur
 ```
-index.html             3 tab: Peta, Analisis KDD, Profil Wilayah
+index.html             3 tab: Peta, Analisis K-Means, Profil Wilayah
 css/ js/               tema dan logika aplikasi
 data/                  kabupaten.js, model.js, points.js (dibuat oleh build_data.py)
-scripts/build_data.py  pipeline KDD tahap 1-5 untuk membangun folder data/
+scripts/build_data.py  pipeline K-Means (pra-pemrosesan sampai evaluasi) untuk membangun folder data/
 scripts/evaluasi_tambahan.py   Silhouette/DBI per k, kestabilan, ablasi, sensitivitas NRT dan bobot IKW
 scripts/buat_gambar.py         gambar untuk laporan
-hasil/                 evaluasi.json dan gambar
+scripts/gambar_tambahan.py     gambar sebaran titik panas dan tahapan K-Means
+scripts/validasi_eksternal.py  korelasi dengan luas kebakaran SiPongi+ (periode sepadan, tanpa 2023)
+scripts/uji_gambut.py          persentase gambut per kabupaten dan perbandingan titik gambut vs non-gambut
+hasil/                 evaluasi.json, validasi_eksternal.json, gambar, data_sipongi/
 notebook/              notebook Colab v2 (sudah dieksekusi)
 ```
 
@@ -30,3 +33,6 @@ python scripts/build_data.py --csv hotspot_kalteng_clean_2022_2026.csv --gadm ga
 
 ## Catatan data
 Periode data 1 Januari 2022 sampai 9 Desember 2026. Data Archive (standard processing) berakhir 31 Agustus 2026; data 1 September 2026 dan sesudahnya berstatus NRT yang bersifat sementara. Ganti dengan standard processing saat tersedia, lalu jalankan ulang skrip.
+
+## Data yang tidak disertakan
+Raster gambut (`10N_110E.tif`, `00N_110E.tif`) tidak disertakan karena sumber dan lisensinya perlu dicatat sendiri. Jalankan `uji_gambut.py` dengan opsi `--tif` yang menunjuk ke kedua berkas tersebut.

@@ -16,18 +16,10 @@ def box(ax, x, y, w, h, t, fc="#f3efe9", fs=9):
     ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.02", fc=fc, ec="#333", lw=1)); ax.text(x + w / 2, y + h / 2, t, ha="center", va="center", fontsize=fs)
 def arrow(ax, x1, y1, x2, y2): ax.annotate("", (x2, y2), (x1, y1), arrowprops=dict(arrowstyle="-|>", color="#333", lw=1.2))
 
-# Alur KDD
-fig, ax = plt.subplots(figsize=(7.2, 5.6)); ax.axis("off"); ax.set_xlim(0, 10); ax.set_ylim(0, 12)
-st = ["1. Seleksi Data\nNASA FIRMS VIIRS NOAA-20\n1 Jan 2022 - 9 Des 2026 (296.215)", "2. Pra-pemrosesan\nFilter, deduplikasi, spatial join GADM,\nMin-Max Scaling (211.596)", "3. Penentuan k\nElbow, Silhouette dan DBI untuk k = 2 sampai 10", "4. Pemodelan K-Means\nKlaster, kelas intensitas,\nIndeks Kerawanan Wilayah (IKW)", "5. Evaluasi dan Interpretasi\nKestabilan seed, ablasi fitur, sensitivitas NRT,\nvalidasi eksternal", "6. Implementasi WebGIS\nLeaflet, Chart.js, GitHub Pages; uji black-box dan SUS"]
-for i, t in enumerate(st):
-    y = 10.2 - i * 2.0; box(ax, 1.2, y, 7.6, 1.5, t, "#fde9d9" if i in (3,) else "#f3efe9")
-    if i < 5: arrow(ax, 5, y, 5, y - 0.5)
-plt.savefig(f"{OUT}/alur_kdd.png", dpi=200, bbox_inches="tight"); plt.close()
-
 # Kerangka berpikir
 fig, ax = plt.subplots(figsize=(7.2, 4.4)); ax.axis("off"); ax.set_xlim(0, 12); ax.set_ylim(0, 8)
 box(ax, 0.2, 2.2, 3.4, 3.6, "PERMASALAHAN\nKarhutla berulang di Kalteng;\ntitik panas belum menjadi\nzonasi yang terukur dan\ndapat dipertanggungjawabkan", "#fde9d9")
-box(ax, 4.3, 2.2, 3.4, 3.6, "TEORI\nKDD, K-Means, Elbow,\nSilhouette dan DBI,\nnormalisasi Min-Max,\nindeks kerawanan, WebGIS", "#e8f0f8")
+box(ax, 4.3, 2.2, 3.4, 3.6, "TEORI\nK-Means, Elbow,\nSilhouette dan DBI,\nnormalisasi Min-Max,\nindeks kerawanan, WebGIS", "#e8f0f8")
 box(ax, 8.4, 2.2, 3.4, 3.6, "SOLUSI\nZonasi berbasis klaster\ndan IKW yang tervalidasi,\ndisajikan melalui WebGIS\ninteraktif dan reproduktif", "#e6f2e2")
 arrow(ax, 3.7, 4, 4.2, 4); arrow(ax, 7.8, 4, 8.3, 4)
 plt.savefig(f"{OUT}/kerangka.png", dpi=200, bbox_inches="tight"); plt.close()

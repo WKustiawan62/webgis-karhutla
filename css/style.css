@@ -21,9 +21,9 @@ main{flex:1;min-height:0}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
 figcaption{display:flex;gap:8px;align-items:center;font-size:.9rem;font-weight:600;margin-bottom:10px}
 .kpi b{font-family:"Archivo";font-size:1.8rem;font-weight:800;display:block;line-height:1.1}.kpi span{color:var(--dim);font-size:.85rem}
-.kdd{display:flex;flex-wrap:wrap;gap:0;font-family:"Archivo";font-size:.82rem}
-.kdd div{flex:1 1 140px;padding:10px 12px;border:1px solid var(--line);margin:-1px 0 0 -1px;background:var(--panel)}
-.kdd small{color:var(--ember);font-weight:800;display:block}
+.tahapan{display:flex;flex-wrap:wrap;gap:0;font-family:"Archivo";font-size:.82rem}
+.tahapan div{flex:1 1 140px;padding:10px 12px;border:1px solid var(--line);margin:-1px 0 0 -1px;background:var(--panel)}
+.tahapan small{color:var(--ember);font-weight:800;display:block}
 .tbl{width:100%;border-collapse:collapse;font-size:.88rem}.tbl th{text-align:left;color:var(--dim);font-weight:600;padding:8px;border-bottom:1px solid var(--line);cursor:pointer;white-space:nowrap}
 .tbl td{padding:8px;border-bottom:1px solid #2a231d}.tbl tr:hover td{background:#241e19}
 .badge{display:inline-block;padding:2px 8px;border-radius:99px;font-family:"Archivo";font-size:.75rem;font-weight:600;color:#fff}

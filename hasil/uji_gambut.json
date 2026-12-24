@@ -1,0 +1,185 @@
+{
+ "cutoff": "2026-07-31",
+ "persen_gambut_kab": {
+  "barito selatan": 42.9,
+  "barito timur": 16.2,
+  "barito utara": 2.1,
+  "gunung mas": 2.5,
+  "kapuas": 36.1,
+  "katingan": 32.7,
+  "kotawaringin barat": 36.6,
+  "kotawaringin timur": 27.5,
+  "lamandau": 2.1,
+  "murung raya": 3.4,
+  "palangka raya": 60.1,
+  "pulang pisau": 83.9,
+  "seruyan": 27.4,
+  "sukamara": 39.5
+ },
+ "persen_gambut_total": 29.5,
+ "perbandingan_titik": {
+  "n_gambut": 143147,
+  "n_non": 68449,
+  "persen_titik_di_gambut": 67.7,
+  "frp": {
+   "median_gambut": 3.73,
+   "median_non": 3.98,
+   "peluang_gambut_lebih_tinggi": 0.497
+  },
+  "brightness": {
+   "median_gambut": 326.82,
+   "median_non": 331.59,
+   "peluang_gambut_lebih_tinggi": 0.482
+  },
+  "persen_intensitas_tinggi": {
+   "gambut": 51.2,
+   "non": 59.9
+  }
+ },
+ "korelasi_kabupaten": {
+  "gambut% vs luas kebakaran per 1.000 km2": {
+   "n": 14,
+   "rho": 0.846,
+   "p": 0.0
+  },
+  "gambut% vs luas kebakaran per titik": {
+   "n": 14,
+   "rho": 0.859,
+   "p": 0.0
+  },
+  "gambut% vs proporsi intensitas tinggi (I)": {
+   "n": 14,
+   "rho": -0.855,
+   "p": 0.0
+  },
+  "gambut% vs rerata FRP": {
+   "n": 14,
+   "rho": -0.719,
+   "p": 0.004
+  },
+  "gambut% vs kepadatan titik": {
+   "n": 14,
+   "rho": 0.754,
+   "p": 0.002
+  },
+  "titik di gambut% vs luas kebakaran per titik": {
+   "n": 14,
+   "rho": 0.736,
+   "p": 0.003
+  }
+ },
+ "tabel": [
+  {
+   "key": "barito selatan",
+   "gambut_pct": 42.9,
+   "titik_di_gambut_pct": 62.9,
+   "ha": 12723.0,
+   "ha_per_titik": 5.2,
+   "I_pct": 72.0
+  },
+  {
+   "key": "barito timur",
+   "gambut_pct": 16.2,
+   "titik_di_gambut_pct": 8.9,
+   "ha": 1537.0,
+   "ha_per_titik": 2.3,
+   "I_pct": 89.0
+  },
+  {
+   "key": "barito utara",
+   "gambut_pct": 2.1,
+   "titik_di_gambut_pct": 1.3,
+   "ha": 2497.0,
+   "ha_per_titik": 1.5,
+   "I_pct": 89.0
+  },
+  {
+   "key": "gunung mas",
+   "gambut_pct": 2.5,
+   "titik_di_gambut_pct": 1.3,
+   "ha": 1690.0,
+   "ha_per_titik": 1.4,
+   "I_pct": 84.0
+  },
+  {
+   "key": "kapuas",
+   "gambut_pct": 36.1,
+   "titik_di_gambut_pct": 56.3,
+   "ha": 40107.0,
+   "ha_per_titik": 9.0,
+   "I_pct": 71.0
+  },
+  {
+   "key": "katingan",
+   "gambut_pct": 32.7,
+   "titik_di_gambut_pct": 19.3,
+   "ha": 11754.0,
+   "ha_per_titik": 2.9,
+   "I_pct": 80.0
+  },
+  {
+   "key": "kotawaringin barat",
+   "gambut_pct": 36.6,
+   "titik_di_gambut_pct": 73.0,
+   "ha": 7294.0,
+   "ha_per_titik": 4.3,
+   "I_pct": 70.0
+  },
+  {
+   "key": "kotawaringin timur",
+   "gambut_pct": 27.5,
+   "titik_di_gambut_pct": 68.0,
+   "ha": 15624.0,
+   "ha_per_titik": 2.7,
+   "I_pct": 70.0
+  },
+  {
+   "key": "lamandau",
+   "gambut_pct": 2.1,
+   "titik_di_gambut_pct": 2.5,
+   "ha": 1086.0,
+   "ha_per_titik": 0.6,
+   "I_pct": 91.0
+  },
+  {
+   "key": "murung raya",
+   "gambut_pct": 3.4,
+   "titik_di_gambut_pct": 2.7,
+   "ha": 2339.0,
+   "ha_per_titik": 1.4,
+   "I_pct": 99.0
+  },
+  {
+   "key": "palangka raya",
+   "gambut_pct": 60.1,
+   "titik_di_gambut_pct": 82.2,
+   "ha": 4043.0,
+   "ha_per_titik": 3.6,
+   "I_pct": 40.0
+  },
+  {
+   "key": "pulang pisau",
+   "gambut_pct": 83.9,
+   "titik_di_gambut_pct": 90.7,
+   "ha": 50790.0,
+   "ha_per_titik": 7.1,
+   "I_pct": 53.0
+  },
+  {
+   "key": "seruyan",
+   "gambut_pct": 27.4,
+   "titik_di_gambut_pct": 56.9,
+   "ha": 18473.0,
+   "ha_per_titik": 3.0,
+   "I_pct": 83.0
+  },
+  {
+   "key": "sukamara",
+   "gambut_pct": 39.5,
+   "titik_di_gambut_pct": 67.1,
+   "ha": 21385.0,
+   "ha_per_titik": 11.7,
+   "I_pct": 81.0
+  }
+ ]
+}

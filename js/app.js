@@ -125,9 +125,9 @@
       options: { plugins: { legend: { display: false } }, scales: { y: { type: "logarithmic" } } } });
   }
 
-  /* ---------- Analisis KDD ---------- */
-  const tahap = ["Data selection","Pra-pemrosesan","Elbow Method","K-Means","Validasi","WebGIS"];
-  $("kdd").innerHTML = tahap.map((t, i) => `<div><small>Tahap ${i + 1}</small>${t}</div>`).join("");
+  /* ---------- Analisis K-Means ---------- */
+  const tahap = ["Pengumpulan data","Pra-pemrosesan data","Penentuan jumlah klaster","Pemodelan K-Means","Evaluasi klaster","Penentuan zona rawan","Implementasi WebGIS"];
+  $("tahapan").innerHTML = tahap.map((t, i) => `<div><small>Tahap ${i + 1}</small>${t}</div>`).join("");
   const kpi = [[M.k_opt, "klaster optimal (Elbow)"], [M.silhouette, "Silhouette Score"], [M.dbi, "Davies-Bouldin Index"], [fmt(M.funnel.at(-1).n), "titik dimodelkan"]];
   $("kpi").innerHTML = kpi.map(([v, l]) => `<div class="card kpi"><b>${v}</b><span>${l}</span></div>`).join("");
 
